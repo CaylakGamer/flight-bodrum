@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1e1e1e"/>
+  <text x="256" y="210" font-family="sans-serif" font-size="160" font-weight="bold" fill="#ffcc00" text-anchor="middle" dominant-baseline="middle">BJV</text>
+  <text x="256" y="380" font-family="sans-serif" font-size="140" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">✈️</text>
+</svg>

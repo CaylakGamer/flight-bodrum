@@ -1,0 +1,15 @@
+# Ortam değişkenleri ve gizli anahtarlar
+.env
+.env.local
+.env.*.local
+
+# Vercel ve bağımlılıklar
+.vercel
+node_modules/
+dist/
+build/
+
+# İşletim sistemi ve editör artıkları
+.DS_Store
+Thumbs.db
+*.log

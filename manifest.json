@@ -1,0 +1,18 @@
+{
+  "name": "BJV Dış Hatlar Geliş",
+  "short_name": "BJV Geliş",
+  "description": "Milas-Bodrum Havalimanı Geliş Uçuş Bilgileri",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#121212",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
